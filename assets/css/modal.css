@@ -1,0 +1,309 @@
+/* Modal Styles */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--overlay-color);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.modal-content {
+    background-color: var(--background-white);
+    border-radius: 8px;
+    width: 90%;
+    max-width: 800px;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    border: 1px solid var(--border-color);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border-color-light);
+}
+
+.modal-header h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--text-color-gray);
+    cursor: pointer;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-close:hover {
+    color: var(--text-color-primary);
+}
+
+.modal-body {
+    padding: 20px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+/* CV Upload Section */
+.cv-upload-section {
+    margin-bottom: 20px;
+}
+
+.cv-upload-area {
+    border: 2px dashed var(--border-color);
+    border-radius: 6px;
+    padding: 40px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.cv-upload-area:hover {
+    border-color: var(--primary-color);
+}
+
+.upload-text {
+    color: var(--primary-color);
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.upload-info {
+    color: var(--text-color-gray);
+    font-size: 12px;
+}
+
+/* Form Styles */
+.candidate-form {
+    margin-top: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.form-row.single {
+    display: flex;
+    width: 100%;
+    margin-bottom: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: var(--text-color-gray-dark);
+}
+
+.required {
+    color: var(--error-color);
+}
+
+.form-group input,
+.form-group select {
+    padding: 10px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+/* Avatar Group */
+.avatar-group {
+    align-items: center;
+}
+
+.avatar-upload {
+    width: 80px;
+    height: 80px;
+    border: 2px solid var(--border-color);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border-color 0.3s;
+}
+
+.avatar-upload:hover {
+    border-color: var(--primary-color);
+}
+
+.avatar-upload i {
+    color: #6B7280;
+    font-size: 24px;
+}
+
+/* Input with buttons */
+.input-with-button {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.input-with-button select {
+    flex: 1;
+}
+
+.btn-ellipsis {
+    padding: 10px 16px;
+    background-color: #F3F4F6;
+    border: 1px solid #D0D5DD;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.input-with-buttons {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.input-with-buttons input {
+    flex: 1;
+}
+
+.btn-add,
+.btn-dropdown {
+    padding: 10px 12px;
+    background-color: #F3F4F6;
+    border: 1px solid #D0D5DD;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #6B7280;
+}
+
+.btn-add:hover,
+.btn-dropdown:hover {
+    background-color: #E5E7EB;
+}
+
+/* Date Input */
+.date-input {
+    position: relative;
+}
+
+.date-icon {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6B7280;
+    pointer-events: none;
+}
+
+.form-group .date-input input {
+    padding-right: 40px;
+}
+
+/* Section Title */
+.section-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-color-gray-dark);
+    margin: 24px 0 16px 0;
+    text-transform: uppercase;
+}
+
+/* Add Education Button */
+.btn-add-education {
+    background-color: transparent;
+    border: none;
+    color: var(--primary-color);
+    font-size: 14px;
+    cursor: pointer;
+    padding: 8px 0;
+    margin-bottom: 16px;
+}
+
+.btn-add-education:hover {
+    text-decoration: underline;
+}
+.form-control{
+    border-color: var(--border-color);
+    border-radius: 6px;
+    font-size: 14px;
+}
+.form-control:focus{
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+/* Modal Footer */
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 16px 20px;
+    border-top: 1px solid #E5E5E5;
+}
+
+.btn-cancel,
+.btn-save {
+    padding: 10px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-cancel {
+    background-color: #F3F4F6;
+    color: var(--text-color-gray-dark);
+    border: 1px solid #D0D5DD;
+}
+
+.btn-cancel:hover {
+    background-color: #E5E7EB;
+}
+
+.btn-save {
+    background-color:  var(--primary-color);
+    color: #fff;
+    border: 1px solid var(--primary-color);
+}
+
+.btn-save:hover {
+    background-color: #1976D2;
+    border-color: #1976D2;
+}
+
+
+

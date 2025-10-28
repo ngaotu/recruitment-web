@@ -1,0 +1,338 @@
+:root {
+    /* Background Colors */
+    --background-main-color: #EBECEF;
+    --background-header-color: #fff;
+    --background-white: #fff;
+    
+    /* Text Colors */
+    --text-color-primary: #000;
+    --text-color-secondary: #fff;
+    --text-color-gray: #6B7280;
+    --text-color-gray-dark: #374151;
+    
+    /* Primary Colors */
+    --primary-color: #2680EB;
+    --primary-color-dark: #1976D2;
+    --hover-button-primary: #2680EB;
+    
+    /* Border & Line Colors */
+    --border-color: #e0e6ec;
+    --border-color-light: #E5E5E5;
+    --border-color-gray: #E5E7EB;
+    /* icon color */
+    --icon-color: #9CA3AF;
+    /* Badge & Error */
+    --error-color: #EF4444;
+    --badge-red: #F44336;
+    
+    /* Button Colors */
+    --button-gray: #F3F4F6;
+    --button-gray-hover: #E5E7EB;
+    
+    /* Overlay */
+    --overlay-color: rgba(0, 0, 0, 0.5);
+}
+.container{
+    background-color: var(--background-main-color);
+}
+/* HEADER */
+.header{
+    height: 50px;
+    background-color: var(--background-header-color);
+}
+.header-left, .header-right{
+   width: 30%;
+}
+.header-search{
+   margin-left: 8px;
+   padding: 4px 16px;
+   height: 35px;
+   background-color: var(--background-main-color);
+   border-radius: 4px;
+}
+.header-search .icon-search{
+    margin-right: 8px;
+}
+.header-search .search-input{
+    border: none;
+    outline: none;
+    background-color: transparent;
+    font-size: 14px;
+}
+.header-search .search-input {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+/* header right  */
+.header-right-item p {
+    font-size: 14px;
+}
+
+.header-icon-wrapper {
+    position: relative;
+    cursor: pointer;
+}
+.header-icon-wrapper:first-child:hover .icon{
+    background-color: var(--hover-button-primary);
+}
+.header-icon-wrapper:first-child:hover p {
+    color: var(--hover-button-primary);
+}
+
+.cart-item {
+    font-size: 20px;
+    color: var(--primary-color);
+}
+
+.cart-count {
+    position: absolute;
+    background-color: red;
+    color: white;
+    font-size: 10px;
+    border-radius: 50%;
+    padding: 2px 4px;
+    top: -8px;
+    right: -8px;
+
+}
+
+.gap-2 {
+    gap: 16px;
+}
+
+/* MAIN CONTENT */
+/* SIDEBAR */
+.sidebar {
+    width: 250px;
+    background-color: #2A3547;
+    color: #fff;
+    transition: width 0.3s ease;
+    /* overflow: hidden; */
+}
+.menu-item{
+    margin: 12px;
+    font-size: 14px;
+    font-weight: 500;
+}
+/* Sidebar collapsed state */
+.sidebar.collapsed {
+    width: 70px;
+}
+
+.sidebar.collapsed .menu-item span {
+    display: none;
+}
+
+.sidebar.collapsed .menu-item {
+    justify-content: center;
+    padding: 12px 0;
+}
+
+.sidebar.collapsed .sidebar-footer {
+    /* padding: 16px 0; */
+}
+
+.sidebar.collapsed .btn-collapse {
+    height: 40px;
+    border-radius: 4px;
+    
+    padding: 8px;
+}
+
+
+
+
+.sidebar-menu {
+    padding: 16px 0;
+}
+
+.menu-item {
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.menu-item:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.menu-item.active {
+    background-color: #1989E6;
+}
+
+.menu-item span {
+    transition: opacity 0.2s ease;
+    white-space: nowrap;
+}
+
+.menu-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding: 16px;
+}
+
+/* CONTENT */
+.content-header {
+    position: relative; /* Đảm bảo header luôn hiển thị */
+    z-index: 10; /* Đảm bảo header không bị che */
+    margin-bottom: 20px; /* Thêm khoảng cách với phần dưới */
+}
+
+.content-header .btn-primary:hover {
+    filter: brightness(1.2);
+}
+.content-header .title-left{
+    font-size: 20px;
+}
+/* Main content layout */
+.main-content {
+    overflow-x: hidden; /* Ngăn cuộn ngang ở main content */
+    overflow-y: auto; /* Cho phép cuộn dọc nếu cần */
+}
+
+/* Job Listings */
+.job-listings-section {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 20px;
+    overflow: visible; /* Cho phép các phần tử con hiển thị đầy đủ */
+    min-height: 400px; /* Đảm bảo có đủ không gian */
+}
+
+
+
+
+.filters {
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    position: relative; /* Đảm bảo filters luôn hiển thị */
+    z-index: 5; /* Đảm bảo filters không bị che */
+}
+
+.search-quick {
+    border: 1px solid #e0e6ec;
+    background-color: var(--background-white);
+    border-radius: 4px;
+    padding: 8px 12px;
+}
+.search-quick:hover{
+    border: 1px solid var(--primary-color);
+}
+.search-quick input {
+    max-width: 200px; 
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.search-quick .icon-search {
+    margin-right: 8px;
+}
+
+.search-quick input {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    flex: 1;
+}
+
+
+
+.filter-info {
+    color: #666;
+    font-size: 14px;
+}
+
+.sort-select {
+    padding: 8px;
+    border: 1px solid var(--background-main-color);
+    border-radius: 4px;
+}
+
+/* Job Table */
+.job-table {
+    width: 100%;
+    min-width: 1200px; 
+    border-collapse: collapse;
+    table-layout: auto; 
+}
+
+/* Table container with scroll */
+.job-table-container {
+    max-height: 400px; 
+    overflow-x: auto;
+    overflow-y: auto;
+    border: 1px solid var(--border-color-light);
+    border-radius: 6px;
+    width: 100%; 
+    display: block; 
+    margin-bottom: 20px;
+}
+
+.job-table-container::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+.job-table-container::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 4px;
+}
+
+.job-table-container::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+
+.job-table-container::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+.job-table th {
+    text-align: left;
+    padding: 12px;
+    background-color: #F5F5F5;
+    font-weight: 600;
+    border-bottom: 2px solid var(--background-main-color);
+    white-space: nowrap; 
+    min-width: 150px; 
+    position: sticky; 
+    top: 0;
+    z-index: 10;
+}
+
+.job-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    white-space: nowrap; 
+    min-width: 150px;
+}
+
+.job-table tbody tr:hover {
+    background-color: #E1EEFF;
+}
+
+/* Pagination */
+.pagination-container {
+    margin-top: 20px;
+    padding: 10px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 50px; 
+}
+
+
+
+
+
